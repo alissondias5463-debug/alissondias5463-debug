@@ -46,6 +46,7 @@ eu estou aprendendo sobre essa linguagem de programação, pretendo fazer estagi
 - Evoluir todos os dias.
 - Ter fé e persistir nos meus objetivos.
 - Seja bem vindo(a) -_-
+- Me siga no Instagram: @Alisson_7kj
 
 ## MINHA FILOSOFIA
 
